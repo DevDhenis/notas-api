@@ -54,7 +54,7 @@ def estado(promedio):
 def validar_notas(texto):
     try:
         notas = [float(x) for x in texto.split(",")]
-    except:
+    except ValueError:
         return None
     for n in notas:
         if n < NOTA_MINIMA or n > NOTA_MAXIMA:
